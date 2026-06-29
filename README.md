@@ -63,7 +63,7 @@ I am a passionate **Full Stack Developer** dedicated to building scalable, high-
   <tr>
     <td width="50%" align="center" valign="top">
       <p align="center">
-        <b>Front-End Development: Responsive Design • State Management • UI/UX</b><br>
+        <b>Front-End Development: Responsive Design • State Management • UI/UX</b><br><br>
         <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" /><br>
         <img src="https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js&logoColor=white" /><br>
         <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white" /><br>
@@ -74,7 +74,7 @@ I am a passionate **Full Stack Developer** dedicated to building scalable, high-
     </td>
     <td width="50%" align="center" valign="top">
       <p align="center">
-        <b>Back-End Architecture: Microservices • Serverless • APIs</b><br>
+        <b>Back-End Architecture: Microservices • Serverless • APIs</b><br><br>
         <img src="https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white" /><br>
         <img src="https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54" /><br>
         <img src="https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=61DAFB" /><br>
@@ -87,7 +87,7 @@ I am a passionate **Full Stack Developer** dedicated to building scalable, high-
   <tr>
     <td width="50%" align="center" valign="top">
       <p align="center">
-        <b>Database & Caching: Relational • NoSQL • In-Memory</b><br>
+        <b>Database & Caching: Relational • NoSQL • In-Memory</b><br><br>
         <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" /><br>
         <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white" /><br>
         <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" /><br>
@@ -98,7 +98,7 @@ I am a passionate **Full Stack Developer** dedicated to building scalable, high-
     </td>
     <td width="50%" align="center" valign="top">
       <p align="center">
-        <b>DevOps & Cloud: Infrastructure as Code • CI/CD • Orchestration</b><br>
+        <b>DevOps & Cloud: Infrastructure as Code • CI/CD • Orchestration</b><br><br>
         <img src="https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white" /><br>
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" /><br>
         <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" /><br>
@@ -112,7 +112,7 @@ I am a passionate **Full Stack Developer** dedicated to building scalable, high-
   <tr>
     <td colspan="2" align="center" valign="top">
       <p align="center">
-        <b>API & Tools: REST • GraphQL • Testing</b><br>
+        <b>API & Tools: REST • GraphQL • Testing</b><br><br>
         <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white" /><br>
         <img src="https://img.shields.io/badge/LLMs-000000?style=flat&logo=openai&logoColor=white" /><br>
         <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" /><br>
