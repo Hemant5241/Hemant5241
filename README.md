@@ -175,5 +175,5 @@ I am a passionate **Full Stack Developer** dedicated to building scalable, high-
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=00FFFF&center=true&vCenter=true&width=800&height=40&lines=Let's+build+something+amazing+together!+🚀" alt="Footer Message" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=00FFFF&center=true&vCenter=true&width=800&height=40&lines=Let%27s+build+something+amazing+together!" alt="Footer Message" />
 </div>
