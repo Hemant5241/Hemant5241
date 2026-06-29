@@ -16,7 +16,7 @@
   <tr>
     <td><a href="https://github.com/Hemant5241"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a></td>
     <td><a href="https://www.linkedin.com/in/hemant-bhosale"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a></td>
-    <td><a href="mailto:bhosale.hemant5241@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a></td>
+    <td><a href="https://mail.google.com/mail/?view=cm&fs=1&to=bhosale.hemant5241@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a></td>
     <td><a href="https://instagram.com/_bhosale_patil"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a></td>
   </tr>
 </table>
@@ -50,7 +50,7 @@ I am a passionate **Full Stack Developer** dedicated to building scalable, high-
     <td width="50%" valign="top">
       <h3>📫 Connect With Me</h3>
       Always open to collaboration and new opportunities.<br/>
-      Email me at: <a href="mailto:bhosale.hemant5241@gmail.com"><b>bhosale.hemant5241@gmail.com</b></a>
+      Email me at: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bhosale.hemant5241@gmail.com" target="_blank"><b>bhosale.hemant5241@gmail.com</b></a>
     </td>
   </tr>
 </table>
