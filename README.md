@@ -31,29 +31,18 @@
 
 I am a passionate **Full Stack Developer** dedicated to building scalable, high-performance web applications. I specialize in designing seamless user interfaces and architecting robust backend systems that power modern digital experiences.
 
-<table align="center" width="100%" border="0" cellpadding="10" cellspacing="0">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚀 Current Focus</h3>
-      Building scalable apps using <b>React</b>, <b>Next.js</b>, and <b>Django REST Framework</b> while mastering <b>Cloud Deployments</b>.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌱 Currently Learning</h3>
-      Deep diving into <b>Microservices Architecture</b>, distributed systems, and real-time communication via <b>WebRTC</b>.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💬 Let's Discuss</h3>
-      I love talking about <b>Full Stack Web Development</b>, API Design, UI/UX, and best engineering practices.
-    </td>
-    <td width="50%" valign="top">
-      <h3>📫 Connect With Me</h3>
-      Always open to collaboration and new opportunities.<br/>
-      Email me at: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bhosale.hemant5241@gmail.com" target="_blank"><b>bhosale.hemant5241@gmail.com</b></a>
-    </td>
-  </tr>
-</table>
+### 🚀 Current Focus
+Building scalable apps using **React**, **Next.js**, and **Django REST Framework** while mastering **Cloud Deployments**.
+
+### 🌱 Currently Learning
+Deep diving into **Microservices Architecture**, distributed systems, and real-time communication via **WebRTC**.
+
+### 💬 Let's Discuss
+I love talking about **Full Stack Web Development**, API Design, UI/UX, and best engineering practices.
+
+### 📫 Connect With Me
+Always open to collaboration and new opportunities.<br/>
+Email me at: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bhosale.hemant5241@gmail.com" target="_blank"><b>bhosale.hemant5241@gmail.com</b></a>
 
 <br/>
 
